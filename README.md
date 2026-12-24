@@ -5,7 +5,6 @@
 ---
 
 ### 🌟 ข้อมูลส่วนตัว (About Me)
-
 - 🎓 **กำลังศึกษา:** วิทยาลัยเทคนิคกระบี่ (Krabi Technical College)
 - 💻 **สิ่งที่กำลังเรียนรู้:** HTML, CSS และการพัฒนาเว็บไซต์เบื้องต้น
 - 🎯 **เป้าหมาย:** พัฒนาทักษะด้านการเขียนโค้ดและนำไปต่อยอดในการทำงานจริง
@@ -14,7 +13,6 @@
 ---
 
 ### 🛠️ ทักษะและโปรแกรมที่ถนัด (Skills & Tools)
-
 - **Languages:** HTML, CSS
 - **Tools:** VS Code, GitHub
 - **Others:** Microsoft Office (Word, Excel, PowerPoint), การตัดต่อวิดีโอเบื้องต้น
@@ -23,18 +21,20 @@
 
 ### 📜 ใบประกาศนียบัตร (Certificates)
 
-| ใบประกาศนียบัตร 1 | ใบประกาศนียบัตร 2 |
-| :---: | :---: |
-| <img src="https://drive.google.com/thumbnail?id=1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f&sz=w1000" width="350" alt="Certificate 1"> | <img src="https://drive.google.com/thumbnail?id=1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f&sz=w1000" width="350" alt="Certificate 2"> |
+| ใบประกาศนียบัตร |
+| :---: |
+| <img src="./certificates/sermi.png" width="500" alt="Certificate - สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร"> |
+| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร**<br>ออกให้เมื่อวันที่ 25 กรกฎาคม พ.ศ. 2569<br>โดย มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Microsoft (ประเทศไทย) และ Triangle Soft<br>([เปิดดูไฟล์ PDF](./certificates/sermi.pdf)) |
 
 ---
 
 ### 📫 ช่องทางการติดต่อ (Contact)
-
 - 📧 **อีเมล:** 68219010029@kbtc.ac.th
 - 📍 **ที่อยู่:** 33/1 ม.6 ต.อ่าวนาง อ.เมือง จ.กระบี่, ประเทศไทย
 - 📘 **Facebook:** Nawapol Hemha
 - 📱 **เบอร์ติดต่อ:** 0813729013
 - 📸 **Instagram:** nxwxpxl09._
+
+---
 
 ⭐️ **ขอบคุณที่แวะเข้ามาชมโปรไฟล์ของผมครับ!**
