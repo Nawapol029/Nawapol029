@@ -48,7 +48,7 @@
 
 | ใบประกาศนียบัตร 1 | ใบประกาศนียบัตร 2 |
 | :---: | :---: |
-| <img src="https://drive.google.com/thumbnail?id=sermi.pdf" width="350" alt="Certificate 1"> | <img src="https://drive.google.com/thumbnail?id=sermi.pdf" width="350" alt="Certificate 2"> |
+| <img src="https://drive.google.com/thumbnail?id=https://drive.google.com/file/d/1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f/view?usp=drive_link&sz=w1000" width="350" alt="Certificate 1"> | <img src="https://drive.google.com/thumbnail?id=https://drive.google.com/file/d/1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f/view?usp=drive_link&sz=w1000" width="350" alt="Certificate 2"> |
 | **ชื่อการอบรม / การแข่งขัน** | **ชื่อการอบรม / การแข่งขัน** |
 
 ---
