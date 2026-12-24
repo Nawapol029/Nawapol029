@@ -24,7 +24,7 @@
 | ใบประกาศนียบัตร |
 | :---: |
 |<img src="./certificates/sermi.png.jpg" width="500" alt="Certificate - สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร">|
-| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร**<br>ออกให้เมื่อวันที่ 25 กรกฎาคม พ.ศ. 2569<br>โดย มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Microsoft (ประเทศไทย) และ Triangle Soft<br>([เปิดดูไฟล์ PDF](./certificates/sermi.pdf)) |
+
 
 ---
 
