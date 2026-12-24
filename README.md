@@ -5,6 +5,7 @@
 ---
 
 ### 🌟 ข้อมูลส่วนตัว (About Me)
+
 - 🎓 **กำลังศึกษา:** วิทยาลัยเทคนิคกระบี่ (Krabi Technical College)
 - 💻 **สิ่งที่กำลังเรียนรู้:** HTML, CSS และการพัฒนาเว็บไซต์เบื้องต้น
 - 🎯 **เป้าหมาย:** พัฒนาทักษะด้านการเขียนโค้ดและนำไปต่อยอดในการทำงานจริง
@@ -13,6 +14,7 @@
 ---
 
 ### 🛠️ ทักษะและโปรแกรมที่ถนัด (Skills & Tools)
+
 - **Languages:** HTML, CSS
 - **Tools:** VS Code, GitHub
 - **Others:** Microsoft Office (Word, Excel, PowerPoint), การตัดต่อวิดีโอเบื้องต้น
@@ -23,57 +25,16 @@
 
 | ใบประกาศนียบัตร 1 | ใบประกาศนียบัตร 2 |
 | :---: | :---: |
-| <img src="https://drive.google.com/thumbnail?id=# 👨‍💻 สวัสดีครับ ผม นวพล เหมหา (อัดฮา)
-
-ผมกำลังศึกษาอยู่ระดับชั้น **ปวช.2/2 แผนกเทคโนโลยีสารสนเทศ** ที่วิทยาลัยเทคนิคกระบี่ มีความสนใจในด้านเทคโนโลยีคอมพิวเตอร์และการสร้างเว็บไซต์ 🚀
-
----
-
-### 🌟 ข้อมูลส่วนตัว (About Me)
-- 🎓 **กำลังศึกษา:** วิทยาลัยเทคนิคกระบี่ (Krabi Technical College)
-- 💻 **สิ่งที่กำลังเรียนรู้:** HTML, CSS และการพัฒนาเว็บไซต์เบื้องต้น
-- 🎯 **เป้าหมาย:** พัฒนาทักษะด้านการเขียนโค้ดและนำไปต่อยอดในการทำงานจริง
-- ⚽ **งานอดิเรก:** เล่นฟุตบอลและกีฬาต่างๆ
-
----
-
-### 🛠️ ทักษะและโปรแกรมที่ถนัด (Skills & Tools)
-- **Languages:** HTML, CSS
-- **Tools:** VS Code, GitHub
-- **Others:** Microsoft Office (Word, Excel, PowerPoint), การตัดต่อวิดีโอเบื้องต้น
-
----
-
-### 📜 ใบประกาศนียบัตร (Certificates)
-
-| ใบประกาศนียบัตร 1 | ใบประกาศนียบัตร 2 |
-| :---: | :---: |
-| <img src="https://drive.google.com/thumbnail?id=https://drive.google.com/file/d/1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f/view?usp=drive_link&sz=w1000" width="350" alt="Certificate 1"> | <img src="https://drive.google.com/thumbnail?id=https://drive.google.com/file/d/1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f/view?usp=drive_link&sz=w1000" width="350" alt="Certificate 2"> |
-| **ชื่อการอบรม / การแข่งขัน** | **ชื่อการอบรม / การแข่งขัน** |
+| <img src="https://drive.google.com/thumbnail?id=1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f&sz=w1000" width="350" alt="Certificate 1"> | <img src="https://drive.google.com/thumbnail?id=1SRA5pnRNiK8cvinA84K2GR2fue3z7D1f&sz=w1000" width="350" alt="Certificate 2"> |
 
 ---
 
 ### 📫 ช่องทางการติดต่อ (Contact)
+
 - 📧 **อีเมล:** 68219010029@kbtc.ac.th
 - 📍 **ที่อยู่:** 33/1 ม.6 ต.อ่าวนาง อ.เมือง จ.กระบี่, ประเทศไทย
 - 📘 **Facebook:** Nawapol Hemha
 - 📱 **เบอร์ติดต่อ:** 0813729013
 - 📸 **Instagram:** nxwxpxl09._
-
----
-
-⭐️ **ขอบคุณที่แวะเข้ามาชมโปรไฟล์ของผมครับ!**" width="350" alt="Certificate 1"> | <img src="https://drive.google.com/thumbnail?id=ใส่_FILE_ID_ตรงนี้&sz=w1000" width="350" alt="Certificate 2"> |
-| **ชื่อการอบรม / การแข่งขัน** | **ชื่อการอบรม / การแข่งขัน** |
-
----
-
-### 📫 ช่องทางการติดต่อ (Contact)
-- 📧 **อีเมล:** 68219010029@kbtc.ac.th
-- 📍 **ที่อยู่:** 33/1 ม.6 ต.อ่าวนาง อ.เมือง จ.กระบี่, ประเทศไทย
-- 📘 **Facebook:** Nawapol Hemha
-- 📱 **เบอร์ติดต่อ:** 0813729013
-- 📸 **Instagram:** nxwxpxl09._
-
----
 
 ⭐️ **ขอบคุณที่แวะเข้ามาชมโปรไฟล์ของผมครับ!**
